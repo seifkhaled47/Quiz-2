@@ -1,0 +1,37 @@
+.nav{
+    left: -310px;
+    transition: 1s;
+}
+.links ul li{
+    bottom: -190px;
+    transition: 0.7s;
+    transition-delay: 0.5s;
+}
+button{
+    background-color: transparent;
+    border: none;
+}
+i{
+    cursor: pointer;
+}
+.cursor-pointer{
+    cursor: pointer;
+}
+.overlay{
+    background-color: #f9f6f6ca;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    bottom: -100%;
+    transition: 1s;
+}
+.meal-item:hover .overlay{
+    bottom: 0;
+}
+.loading-screen{
+    height: 120%;
+}
+::placeholder {
+    color: #bababa !important;       
+    opacity: 1;              
+}
